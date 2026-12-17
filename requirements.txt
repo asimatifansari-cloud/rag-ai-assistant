@@ -5,3 +5,5 @@ langchain-groq
 langchain-community
 faiss-cpu
 pypdf
+langchain-huggingface
+sentence-transformers
