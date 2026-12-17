@@ -8,3 +8,5 @@ pypdf
 langchain-huggingface
 sentence-transformers
 langchain-text-splitters
+chromadb
+rank-bm25
